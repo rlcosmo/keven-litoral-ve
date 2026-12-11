@@ -18,8 +18,8 @@ Site institucional estático da Keven Litoral VE.
 3. Selecione o repositório `rlcosmo/keven-litoral-ve` e a branch `main`.
 4. Configuração de build:
    - Framework preset: **None**.
-   - Build command: **(deixe em branco)**.
-   - Build output directory: **/** (raiz do repositório) ou **.**, conforme a interface.
+   - Build command: **(deixe em branco)** ou `exit 0`, conforme a interface.
+   - Build output directory: **`.`** (raiz do repositório, onde está o `index.html`).
    - Root directory: raiz (padrão).
 5. Clique em **Save and Deploy**.
 6. Aguarde o status de sucesso e acesse a URL `*.pages.dev` atribuída pela Cloudflare.
